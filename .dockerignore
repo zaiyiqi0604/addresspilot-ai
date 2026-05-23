@@ -1,0 +1,16 @@
+.git
+.github
+.next
+node_modules
+npm-debug.log*
+.env*
+!.env.example
+addresspilot-hackathon-*.json
+*.pem
+tmp-mcp
+.cursor
+coverage
+README.md
+docs
+scripts/demo-script.md
+scripts/test-payload.json
